@@ -25,6 +25,14 @@ python show_books.py
 
 Files: `scores.py`, `scores.json`
 
+First, start the server in one terminal and keep it running:
+
+```
+python -m http.server 8000
+```
+
+Then open a second terminal and run:
+
 ```
 python scores.py
 ```
